@@ -454,6 +454,8 @@
     .sched-nov tbody tr.well-row td { border-bottom: 2px solid var(--sage-light); }
     .sched-nov td.hl { font-size: 0.76rem; }
     .sched-nov td.res { color: var(--text-light); font-style: italic; font-size: 0.72rem; }
+    .sched-tag { display: block; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--taupe-dark); font-weight: 700; margin-bottom: 0.15rem; }
+    .sched-holiday { margin: 1.25rem auto 0; max-width: 560px; text-align: center; font-size: 0.8rem; line-height: 1.8; color: var(--text); background: var(--sage-pale); border-radius: 8px; padding: 1rem 1.25rem; }
     .sched-banner { background: var(--sage); color: white; font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; text-align: center; padding: 0.7rem 1rem; border-radius: 8px 8px 0 0; }
   </style>
   <script src="https://widgets.mindbodyonline.com/javascripts/healcode.js" type="text/javascript"></script>
@@ -560,7 +562,7 @@
     </div>
   </div>
   <p class="nov-footer">Is it a lot? Yes! Are we also adding more class times? Also yes!<span>We believe the gains &mdash; inside and out &mdash; will be immeasurable. We hope you'll join us.</span></p>
-  <button class="btn-primary" onclick="showSection('classes')">See the November Schedule &rarr;</button>
+  <button class="btn-primary" onclick="showSection('classes')">See the December Schedule &rarr;</button>
 </section>
 
 <!-- MEMBERSHIP CTA STRIP -->
@@ -759,7 +761,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
         <!-- Mindbody Schedules widget end -->
       </div>
       <div class="sched-table-wrap" style="margin-top:3rem;">
-        <p class="sched-updated">November Class Schedule &middot; <em>You asked, we listened! New 5 AM and 5:30 PM time slots, plus more of our most popular 6 AM and 8:30 AM classes.</em></p>
+        <p class="sched-updated">December Class Schedule &middot; <em>New this month: Yoga Sculpt with Annie (Mon &amp; Thu 7:15 PM), Saturday 9:30 AM Power Moves, and Stronger with Katie for women 50+ (Tue 7 AM &amp; Thu 12 PM).</em></p>
         <div class="sched-banner">First class is always free! &nbsp;&middot;&nbsp; Find us on Mindbody to book &nbsp;&middot;&nbsp; Membership, punch card &amp; drop-in options</div>
         <table class="sched-table sched-nov">
           <thead>
@@ -768,18 +770,24 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
           <tbody>
             <tr><td class="time" rowspan="2">5:00<small>AM</small></td><td class="studio">The Loft</td><td></td><td></td><td></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td></td><td></td></tr>
             <tr class="well-row"><td class="studio">The Well</td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td></td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td></td><td></td><td></td></tr>
-            <tr><td class="time" rowspan="2">6:00<small>AM</small></td><td class="studio">The Loft</td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Yoga Sculpt <span class="who">w/ Sheila</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td class="hl">Sculpt <span class="who">w/ Kia</span></td><td></td></tr>
-            <tr class="well-row"><td class="studio">The Well</td><td></td><td class="hl">Power Moves <span class="who">w/ Briana</span></td><td></td><td class="hl">Power Moves <span class="who">w/ Morgan</span></td><td></td><td></td></tr>
-            <tr><td class="time" rowspan="2">8:30<small>AM</small></td><td class="studio">The Loft</td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Briana</span></td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Briana</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Kia</span></td><td class="hl">7:30 AM Power Moves <span class="who">Alternating</span></td></tr>
-            <tr class="well-row"><td class="studio">The Well</td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td class="hl">Mom &amp; Me <span class="who">w/ Briana</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Power Moves <span class="who">w/ Kia</span></td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td class="hl">8:30 AM Sculpt <span class="who">w/ Katie</span></td></tr>
-            <tr><td class="time" rowspan="2">4:15<small>PM</small></td><td class="studio">The Loft</td><td></td><td></td><td></td><td class="hl">Sculpt <span class="who">w/ Kia</span></td><td></td><td></td></tr>
-            <tr class="well-row"><td class="studio">The Well</td><td></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td></td><td></td><td></td><td></td></tr>
-            <tr><td class="time" rowspan="2">5:30<small>PM</small></td><td class="studio">The Loft</td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td></td><td class="hl">Sculpt <span class="who">w/ Briana</span></td><td></td><td></td></tr>
+            <tr><td class="time" rowspan="2">6:00<small>AM</small></td><td class="studio">The Loft</td><td></td><td class="hl">Yoga Sculpt <span class="who">w/ Sheila</span></td><td></td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td></td><td></td></tr>
+            <tr class="well-row"><td class="studio">The Well</td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Power Moves <span class="who">w/ Briana</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Power Moves <span class="who">w/ Morgan</span></td><td class="hl">Sculpt <span class="who">w/ Kia</span></td><td></td></tr>
+            <tr><td class="time" rowspan="2">7:00<small>AM</small></td><td class="studio">The Loft</td><td></td><td class="hl"><span class="sched-tag">New &middot; 50+</span>Stronger <span class="who">w/ Katie</span></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="well-row"><td class="studio">The Well</td><td></td><td></td><td></td><td class="hl"><span class="sched-tag">New Time</span>Power Moves <span class="who">w/ Katie</span></td><td></td><td></td></tr>
+            <tr class="well-row"><td class="time">7:30<small>AM</small></td><td class="studio">The Well</td><td></td><td></td><td></td><td></td><td></td><td class="hl">Power Moves <span class="who">Alternating</span></td></tr>
+            <tr><td class="time" rowspan="2">8:30<small>AM</small></td><td class="studio">The Loft</td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Briana</span></td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Briana</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Women, Weights &amp; Worship <span class="who">w/ Kia</span></td><td></td></tr>
+            <tr class="well-row"><td class="studio">The Well</td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td class="hl">Mom &amp; Me <span class="who">w/ Briana</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td class="hl">Power Moves <span class="who">w/ Kia</span></td><td class="hl">Power Moves <span class="who">w/ Katie</span></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td></tr>
+            <tr class="well-row"><td class="time">9:30<small>AM</small></td><td class="studio">The Well</td><td></td><td></td><td></td><td></td><td></td><td class="hl"><span class="sched-tag">New</span>Power Moves <span class="who">Alternating</span></td></tr>
+            <tr class="well-row"><td class="time">12:00<small>PM</small></td><td class="studio">The Loft</td><td></td><td></td><td></td><td class="hl"><span class="sched-tag">New &middot; 50+</span>Stronger <span class="who">w/ Katie</span></td><td></td><td></td></tr>
+            <tr class="well-row"><td class="time">4:15<small>PM</small></td><td class="studio">The Well</td><td></td><td class="hl">Sculpt <span class="who">w/ Katie</span></td><td></td><td class="hl">Power Moves <span class="who">w/ Kia</span></td><td></td><td></td></tr>
+            <tr><td class="time" rowspan="2">5:30<small>PM</small></td><td class="studio">The Loft</td><td class="hl">Vinyasa Flow <span class="who">w/ Sheila</span></td><td class="hl"><span class="sched-tag">Beginner</span>Vinyasa Flow <span class="who">w/ Sheila</span></td><td></td><td class="hl">Sculpt <span class="who">w/ Briana</span></td><td></td><td></td></tr>
             <tr class="well-row"><td class="studio">The Well</td><td></td><td class="hl">Power Moves <span class="who">w/ Briana</span></td><td></td><td></td><td></td><td></td></tr>
             <tr><td class="time" rowspan="2">6:30<small>PM</small></td><td class="studio">The Loft</td><td></td><td></td><td class="hl">Sculpt <span class="who">w/ Morgan</span></td><td></td><td></td><td></td></tr>
             <tr class="well-row"><td class="studio">The Well</td><td></td><td></td><td class="res">Reserved</td><td></td><td></td><td></td></tr>
+            <tr class="well-row"><td class="time">7:15<small>PM</small></td><td class="studio">The Well</td><td class="hl"><span class="sched-tag">New</span>Yoga Sculpt <span class="who">w/ Annie</span></td><td></td><td></td><td class="hl"><span class="sched-tag">New</span>Yoga Sculpt <span class="who">w/ Annie</span></td><td></td><td></td></tr>
           </tbody>
         </table>
+        <div class="sched-holiday"><strong>Holiday Hours</strong><br>Thu, Dec 24 &middot; Regular classes canceled &middot; Christmas Eve special, time TBD<br>Fri, Dec 25 &middot; All classes canceled<br>Thu, Dec 31 &middot; Regular classes canceled &middot; New Year&rsquo;s Eve special, time TBD</div>
         <p style="text-align:center;font-size:0.7rem;color:var(--text-light);margin-top:0.75rem;">The Loft &middot; upper studio &nbsp;|&nbsp; The Well &middot; lower studio &nbsp;|&nbsp; Small Group Training held at Valhalla Lifting Club</p>
         <p style="text-align:center;font-size:0.8rem;color:var(--text-light);margin-top:1.5rem;">Book your mat in the schedule above. Questions? <a href="mailto:briana.weber@icloud.com" style="color:var(--sage);">Contact Briana</a>.</p>
       </div>
@@ -807,13 +815,18 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
         </div>
         <div class="class-item">
           <h4>Yoga Sculpt</h4>
-          <div class="instructor">The Loft</div>
+          <div class="instructor">The Loft &amp; The Well</div>
           <p>The best of both worlds. Yoga Sculpt pairs flowing yoga sequences with light weights and sculpting work to build strength, balance, and mobility in one class. Expect to breathe deep, move with intention, and feel the burn &mdash; then leave feeling grounded and strong.</p>
         </div>
         <div class="class-item">
           <h4>Power Moves</h4>
           <div class="instructor">The Well</div>
           <p>Turn up the music and bring the energy. Power Moves is an upbeat, strength-focused class built around powerful, functional movement. Expect dumbbells, dynamic exercises, and athletic combinations designed to help you feel stronger and more capable — without turning the class into an all-out HIIT session. You'll work hard, move well, and leave feeling accomplished.</p>
+        </div>
+        <div class="class-item">
+          <h4>Stronger</h4>
+          <div class="instructor">The Loft &middot; New</div>
+          <p>A new class with Katie, designed for women 50+. Tuesdays at 7 AM and Thursdays at 12 PM.</p>
         </div>
         <div class="class-item">
           <h4>Women, Weights &amp; Worship</h4>
@@ -823,7 +836,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
         </div>
         <div class="class-item">
           <h4>Mom &amp; Me</h4>
-          <div class="instructor">The Loft</div>
+          <div class="instructor">The Well</div>
           <p>A class for moms and children under 2! Bring your babe, move your body. The postpartum season is better with community and movement. Spots are limited to 6 — sign up early.</p>
         </div>
         <div class="class-item">
