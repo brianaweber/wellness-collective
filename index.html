@@ -416,6 +416,17 @@
     .bf-btn { margin-top: 1rem; }
     .bf-video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; display: block; }
     .bf-ads { display: grid; gap: 0.9rem; }
+    .study-section { background: var(--sage-pale); padding: 4.5rem 2rem; text-align: center; }
+    .study-inner { max-width: 900px; margin: 0 auto; }
+    .study-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.15rem, 2vw, 1.4rem); color: var(--sage); max-width: 640px; margin: 0 auto 1.25rem; line-height: 1.5; }
+    .study-body { font-size: 0.86rem; line-height: 1.8; color: var(--text-light); max-width: 600px; margin: 0 auto 2rem; }
+    .study-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+    .study-card { background: white; border-radius: 12px; padding: 1.25rem 1rem; border: 1px solid var(--border); }
+    .study-card h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.3rem; color: var(--taupe-dark); margin-bottom: 0.4rem; }
+    .study-card p { font-size: 0.8rem; line-height: 1.7; color: var(--text-light); }
+    .study-bonus { font-size: 0.82rem; line-height: 1.8; color: var(--text); max-width: 640px; margin: 0 auto 1.75rem; }
+    .study-bonus a { color: var(--sage); font-weight: 600; }
+    @media (max-width: 700px) { .study-grid { grid-template-columns: 1fr; } .study-section { padding: 3rem 1.25rem; } }
     .gift-inner { grid-template-columns: 1.2fr 1fr; }
     .gift-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; display: block; }
     .bf-ads img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block; }
@@ -522,6 +533,37 @@
       <p class="bf-body" style="font-size:0.75rem; margin:0.75rem 0 0;">Or pick one up at the front desk before or after class.</p>
     </div>
     <img class="gift-img" src="briana-on-mat.jpg" alt="Briana Weber on a mat at The Wellness Collective Studios" loading="lazy">
+  </div>
+</section>
+
+<!-- NEW YEAR BOOK STUDY · JAN–FEB 2027 -->
+<section class="study-section" id="book-study">
+  <div class="study-inner">
+    <div class="section-eyebrow">Bring In the New Year &middot; 6-Week Book Study</div>
+    <h2 class="section-title" style="margin-bottom:0.75rem;">Making Peace with <em>What I Can&rsquo;t Control</em></h2>
+    <p class="study-sub">Find relief from the exhaustion of overthinking, trying to fix others, and wanting to figure it all out.</p>
+    <p class="study-body">Start 2027 with a little movement and a lot of heart. Each Sunday evening we&rsquo;ll begin with a light workout, then settle in to study Lysa TerKeurst&rsquo;s newest book together.</p>
+    <div class="study-grid">
+      <div class="study-card">
+        <h3>Sunday Evenings</h3>
+        <p><strong>6:30&ndash;7:00 PM</strong> light workout<br><strong>7:05&ndash;8:15 PM</strong> book study</p>
+      </div>
+      <div class="study-card">
+        <h3>Six Sessions</h3>
+        <p>Jan 3, 10 &amp; 17<br>Feb 7, 21 &amp; 28</p>
+      </div>
+      <div class="study-card">
+        <h3>$60 for the Series</h3>
+        <p>Includes your book and all six workouts.</p>
+      </div>
+    </div>
+    <div class="study-bonus"><strong>Bonus:</strong> Hear Lysa TerKeurst in person at Spirit 92.9&rsquo;s Ladies&rsquo; Night Out, Friday, January 29, at River&rsquo;s Edge Convention Center in St. Cloud. Tickets are on sale now. <a href="https://spirit929.com/ladies-night-out/" target="_blank" rel="noopener">Get tickets &rarr;</a></div>
+    <p class="study-body" style="margin-bottom:1.25rem;"><strong>Two steps to save your spot:</strong> sign up, then pay $60 on Venmo to <strong>@briana-weber-1</strong> with &ldquo;Book Study&rdquo; in the note.</p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <!-- BOOK STUDY SIGN-UP: swap this mailto for the Google Form link -->
+      <a class="btn-primary" href="mailto:briana.weber@icloud.com?subject=Book%20Study%20Sign-Up">1. Sign Up &rarr;</a>
+      <a class="btn-outline" href="https://venmo.com/u/briana-weber-1" target="_blank" rel="noopener">2. Pay $60 on Venmo &rarr;</a>
+    </div>
   </div>
 </section>
 
