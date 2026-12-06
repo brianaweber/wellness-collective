@@ -416,6 +416,8 @@
     .bf-btn { margin-top: 1rem; }
     .bf-video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; display: block; }
     .bf-ads { display: grid; gap: 0.9rem; }
+    .gift-inner { grid-template-columns: 1.2fr 1fr; }
+    .gift-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; display: block; }
     .bf-ads img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block; }
     @media (max-width: 900px) {
       .bf-section { padding: 3rem 1.25rem; }
@@ -501,40 +503,33 @@
       </div>
     </section>
 
-    <!-- BLACK FRIDAY SPECIAL · NOV 20–27, 2026 (replace after the sale ends) -->
-<section class="bf-section" id="black-friday">
-  <div class="bf-inner">
+    <!-- GIFT CARDS · HOLIDAY 2026 -->
+<section class="bf-section" id="gift-cards">
+  <div class="bf-inner gift-inner">
     <div class="bf-copy">
-      <div class="section-eyebrow" style="color: var(--sand-light);">Black Friday Special &middot; Nov 20 &ndash; Nov 27</div>
-      <h2 class="bf-title">Gift yourself <em>with wellness.</em></h2>
-      <p class="bf-body">Our biggest offers of the year are here &mdash; for you, or for someone you love. Sale ends Black Friday, November 27.</p>
+      <div class="section-eyebrow" style="color: var(--sand-light);">Gift Cards &middot; The Wellness Collective</div>
+      <h2 class="bf-title">Give the gift <em>of wellness.</em></h2>
+      <p class="bf-body">For the friend who gives everyone else her time, the sister who keeps saying &ldquo;someday,&rdquo; or for you. A gift card to The Wellness Collective is time, strength, and community, wrapped up.</p>
       <div class="bf-offer">
-        <div class="bf-offer-head"><span>3 Months Unlimited</span><strong>$180</strong></div>
-        <p>Unlimited classes for three months, one-time payment, no contract. <strong>Plus a free TWC 40oz tumbler</strong> while supplies last.</p>
+        <div class="bf-offer-head"><span>Gift someone you love</span></div>
+        <p>Any amount you choose. We&rsquo;ll have it ready to tuck into a card or stocking.</p>
       </div>
       <div class="bf-offer">
-        <div class="bf-offer-head"><span>12-Class Pack</span><strong>$90</strong></div>
-        <p>Pay for 10, get 2 free classes.</p>
+        <div class="bf-offer-head"><span>Gift yourself</span></div>
+        <p>Take time for you. You don&rsquo;t need permission to come back to yourself, and January is closer than it looks.</p>
       </div>
-      <div class="bf-offer">
-        <div class="bf-offer-head"><span>25-Class Pack</span><strong>$180</strong></div>
-        <p>Pay for 20, get 5 free classes. Class packs make a perfect holiday gift!</p>
-      </div>
-      <button class="btn-primary bf-btn" onclick="showSection('membership')">Shop the Sale &rarr;</button>
+      <a class="btn-primary bf-btn" href="mailto:briana.weber@icloud.com?subject=Gift%20Card">Get a Gift Card &rarr;</a>
+      <p class="bf-body" style="font-size:0.75rem; margin:0.75rem 0 0;">Or pick one up at the front desk before or after class.</p>
     </div>
-    <video class="bf-video" src="bf-promo.mp4" poster="bf-promo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Black Friday Special video: 3 months unlimited for $180 with a free 40oz tumbler"></video>
-    <div class="bf-ads">
-      <img src="bf-3-month.jpg" alt="Black Friday Special: 3 months unlimited classes for $180, one-time payment, with an exclusive TWC 40oz tumbler while supplies last" loading="lazy">
-      <img src="bf-class-packs.jpg" alt="Black Friday Special bonus classes: 12-class pack for $90 and 25-class pack for $180" loading="lazy">
-    </div>
+    <img class="gift-img" src="briana-on-mat.jpg" alt="Briana Weber on a mat at The Wellness Collective Studios" loading="lazy">
   </div>
 </section>
 
-<!-- NOVEMBER: TOGETHER = STRONG -->
+<!-- LOOKING AHEAD: TOGETHER = STRONG -->
 <section class="nov-section">
-  <div class="section-eyebrow">This November at TWC</div>
+  <div class="section-eyebrow">Looking Ahead to 2027</div>
   <h2 class="section-title" style="margin-bottom: 1rem;">Together = <em>Strong.</em></h2>
-  <p class="nov-intro">Our studio is built on the belief that true wellness happens on all fronts &mdash; physical, mental, emotional, and spiritual. This month we're bringing you more ways to get strong <strong>and</strong> strengthen others.</p>
+  <p class="nov-intro">Our studio is built on the belief that true wellness happens on all fronts &mdash; physical, mental, emotional, and spiritual. As we head into 2027, we're building more ways to get strong <strong>and</strong> strengthen others.</p>
   <div class="nov-grid">
     <div class="nov-card">
       <div class="nov-num">01</div>
@@ -546,31 +541,29 @@
     </div>
     <div class="nov-card">
       <div class="nov-num">02</div>
-      <div class="nov-kicker">Give Back</div>
-      <h3>Safe Families for Children</h3>
-      <p>SFFC practices radical hospitality, disruptive generosity, and intentional compassion &mdash; addressing the social isolation, limited resources, and parental stress that often lead to foster care and family separation. We can get behind that!</p>
-      <div class="nov-highlight"><strong>Every dollar you donate through us</strong> is an entry to win a free month at TWC for you <em>and</em> a friend.</div>
-      <a class="nov-link" href="mailto:briana.weber@icloud.com?subject=Safe%20Families%20Donation">Ask how to donate &rarr;</a>
+      <div class="nov-kicker">Growing With You</div>
+      <h3>More Classes, More Ways to Move</h3>
+      <p>You filled our classes and asked for more, so we listened. December brings new times, Yoga Sculpt with Annie, and Stronger, a new class with Katie for women 50+. More is on the way in 2027.</p>
+      <a class="nov-link" href="#" onclick="showSection('classes'); return false;">See what's new &rarr;</a>
     </div>
     <div class="nov-card">
       <div class="nov-num">03</div>
       <div class="nov-kicker">Give Back</div>
-      <h3>Dragonfly Mental Wellness Foundation</h3>
-      <p>Dragonfly supports local organizations and families working toward better mental wellness in our community. The Empty Chair Gala has been cancelled, but you can still give &mdash; and we'd love to help.</p>
-      <div class="nov-highlight"><strong>Donate through us</strong> the same way as Safe Families &mdash; just ask at the front desk or reach out.</div>
-      <a class="nov-link" href="mailto:briana.weber@icloud.com?subject=Dragonfly%20Donation">Ask how to donate &rarr;</a>
+      <h3>Strengthen Others</h3>
+      <p>Wellness happens on all fronts. We're proud to support local organizations like Safe Families for Children and the Dragonfly Mental Wellness Foundation, and we'd love your help.</p>
+      <a class="nov-link" href="mailto:briana.weber@icloud.com?subject=Giving%20Back">Ask how to give &rarr;</a>
     </div>
   </div>
-  <p class="nov-footer">Is it a lot? Yes! Are we also adding more class times? Also yes!<span>We believe the gains &mdash; inside and out &mdash; will be immeasurable. We hope you'll join us.</span></p>
+  <p class="nov-footer">Thank you for an amazing first six months.<span>We believe the gains &mdash; inside and out &mdash; will be immeasurable. We hope you'll join us.</span></p>
   <button class="btn-primary" onclick="showSection('classes')">See the December Schedule &rarr;</button>
 </section>
 
 <!-- MEMBERSHIP CTA STRIP -->
 <section style="background: var(--sage-pale); padding: 2.5rem 2rem; text-align: center;">
-<h2 class="section-title" style="margin-bottom: 0.5rem;">Your first class is <em>always free.</em></h2>
-<p style="font-size: 0.82rem; color: var(--text-light); max-width: 560px; margin: 0 auto 1.5rem; line-height: 1.8;">Come see why Alexandria is talking about The Wellness Collective Studios! Try a class on us!</p>
+<h2 class="section-title" style="margin-bottom: 0.5rem;">Take time <em>for you.</em></h2>
+<p style="font-size: 0.82rem; color: var(--text-light); max-width: 560px; margin: 0 auto 1.5rem; line-height: 1.8;">Come see why Alexandria is talking about The Wellness Collective Studios. Drop in for any class, or find the membership that fits your life.</p>
 <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-<button class="btn-primary" onclick="showSection('membership')">Black Friday: 3 Months for $180 →</button>
+<button class="btn-primary" onclick="showSection('membership')">Explore Memberships →</button>
 <button class="btn-outline" onclick="showSection('classes')">See the Schedule</button>
 </div>
 </section>
@@ -693,7 +686,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
           <div class="section-eyebrow">Find Your Community Here</div>
           <h2 class="section-title">Choose your path<br>to <em>The Wellness Collective</em></h2>
           <p style="font-size: 0.85rem; color: var(--text-light); max-width: 600px; margin: 0 auto; line-height: 1.8;">
-            Your first class is always free. After that, choose what works best for you — drop in when you can, or commit to a membership and get the most out of everything The Wellness Collective has to offer.
+            Choose what works best for you — drop in when you can, or commit to a membership and get the most out of everything The Wellness Collective has to offer.
           </p>
         </div>
       </div>
@@ -722,7 +715,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
       <div class="punch-box">
         <div>
           <h3>Just want one class?</h3>
-          <p>Attend any class, including Mom &amp; Me, whenever it fits. <strong>Your first class is always free.</strong></p>
+          <p>Attend any class, including Mom &amp; Me, whenever it fits.</p>
           <!-- Mindbody: drop-in -->
           <div class="mb-link mb-dropin" data-fallback="Drop-In%20Class"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="135672" data-mb-site-id="5754554" data-service-id="100062" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Drop In for $10 &rarr;"></healcode-widget></div>
         </div>
@@ -752,7 +745,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
       <div id="book" class="sched-table-wrap" style="margin-top:2rem; scroll-margin-top:110px;">
         <p class="sched-updated">Book a Class &middot; <em>Pick a class below to reserve your mat.</em></p>
         <div class="dropin-strip">
-          <span><strong>New here?</strong> Your first class is free. After that, drop in anytime for $10.</span>
+          <span><strong>New here?</strong> Drop in anytime for $10 and see what you think.</span>
           <div class="mb-link mb-dropin" data-fallback="Drop-In%20Class"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="135672" data-mb-site-id="5754554" data-service-id="100062" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Buy a $10 Drop-In &rarr;"></healcode-widget></div>
         </div>
         <!-- Mindbody Schedules widget begin -->
@@ -762,7 +755,7 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
       </div>
       <div class="sched-table-wrap" style="margin-top:3rem;">
         <p class="sched-updated">December Class Schedule &middot; <em>New this month: Yoga Sculpt with Annie (Mon &amp; Thu 7:15 PM), Saturday 9:30 AM Power Moves, and Stronger with Katie for women 50+ (Tue 7 AM &amp; Thu 12 PM).</em></p>
-        <div class="sched-banner">First class is always free! &nbsp;&middot;&nbsp; Find us on Mindbody to book &nbsp;&middot;&nbsp; Membership, punch card &amp; drop-in options</div>
+        <div class="sched-banner">Book your mat on Mindbody &nbsp;&middot;&nbsp; Gift cards available &nbsp;&middot;&nbsp; Membership, punch card &amp; drop-in options</div>
         <table class="sched-table sched-nov">
           <thead>
             <tr><th>Time</th><th>Studio</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
