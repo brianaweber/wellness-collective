@@ -1256,12 +1256,12 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
       <div style="font-size:0.65rem; color:rgba(255,255,255,0.5); margin-top:0.25rem;"><a href="tel:9703809595" style="color:rgba(255,255,255,0.5);">970-380-9595</a> · <a href="mailto:briana.weber@icloud.com" style="color:rgba(255,255,255,0.5);">briana.weber@icloud.com</a></div>
     </div>
     <div class="footer-links">
-      <a href="#" onclick="showSection('home')">Home</a>
-      <a href="#" onclick="showSection('membership')">Membership</a>
-      <a href="#" onclick="showSection('classes')">Classes</a>
-      <a href="#" onclick="showSection('training')">Small Group Training</a>
-      <a href="#" onclick="showSection('foundation')">The Foundation</a>
-      <a href="#" onclick="showSection('retreat')">Restore Retreat</a>
+      <a href="#home" onclick="showSection(\'home\'); return false;">Home</a>
+      <a href="#membership" onclick="showSection(\'membership\'); return false;">Membership</a>
+      <a href="#classes" onclick="showSection(\'classes\'); return false;">Classes</a>
+      <a href="#training" onclick="showSection(\'training\'); return false;">Small Group Training</a>
+      <a href="#foundation" onclick="showSection(\'foundation\'); return false;">The Foundation</a>
+      <a href="#retreat" onclick="showSection(\'retreat\'); return false;">Restore Retreat</a>
       <a href="yoga-alexandria-mn.html">Yoga in Alexandria</a>
       <a href="fitness-classes-alexandria-mn.html">Fitness Classes</a>
       <a href="small-group-training-alexandria-mn.html">Small Group Training at Valhalla</a>
@@ -1271,7 +1271,14 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
     <div class="footer-copy">© 2026 The Wellness Collective Studios · Briana Weber · Alexandria, MN</div>
   </footer>
   <script>
-    function showSection(name) {
+    function showSection(name, fromHistory) {
+      // Give each tab its own address (e.g. /#classes) so the Back button works
+      if (!fromHistory) {
+        var want = name === 'home' ? '' : '#' + name;
+        if ((location.hash || '') !== want) {
+          history.pushState({ section: name }, '', want || location.pathname);
+        }
+      }
       // Hide all sections
       document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
       // Remove active from all nav buttons
@@ -1338,14 +1345,19 @@ setTimeout(function () {
 }, 6000);
 </script>
 <script>
-  // Open the right tab when a visitor arrives from another page, e.g. alexandriawell.com/#book
+  // Show the right tab for the current address: on first load (e.g. alexandriawell.com/#book)
+  // and whenever someone presses Back or Forward.
   (function () {
-    var map = { book: 'classes', classes: 'classes', membership: 'membership', training: 'training', foundation: 'foundation', retreat: 'retreat' };
-    var h = (location.hash || '').slice(1);
-    if (map[h]) {
-      showSection(map[h]);
+    var map = { book: 'classes', classes: 'classes', membership: 'membership', training: 'training', foundation: 'foundation', retreat: 'retreat', shop: 'shop' };
+    function fromAddress(isFirstLoad) {
+      var h = (location.hash || '').slice(1);
+      var target = map[h] || 'home';
+      if (isFirstLoad && target === 'home') return;
+      showSection(target, true);
       if (h === 'book') setTimeout(function () { var b = document.getElementById('book'); if (b) b.scrollIntoView(); }, 300);
     }
+    window.addEventListener('popstate', function () { fromAddress(false); });
+    fromAddress(true);
   })();
 </script>
 </body>
