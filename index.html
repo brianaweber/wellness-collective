@@ -4,7 +4,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Wellness Collective Studios — Alexandria, MN</title>
+  <title>The Wellness Collective Studios | Fitness &amp; Yoga in Alexandria, MN</title>
+  <meta name="description" content="Sculpt, Power Moves, strength and yoga classes in Alexandria, MN. Two studios, locker rooms, showers, and a community you'll want to come back to.">
+  <link rel="canonical" href="https://alexandriawell.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Wellness Collective Studios">
+  <meta property="og:title" content="The Wellness Collective Studios | Fitness &amp; Yoga in Alexandria, MN">
+  <meta property="og:description" content="Sculpt, Power Moves, strength and yoga classes in Alexandria, MN. All levels welcome.">
+  <meta property="og:url" content="https://alexandriawell.com/">
+  <meta property="og:image" content="https://alexandriawell.com/briana-balcony.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "The Wellness Collective Studios",
+    "url": "https://alexandriawell.com/",
+    "image": "https://alexandriawell.com/briana-balcony.jpg",
+    "telephone": "+1-970-380-9595",
+    "email": "briana.weber@icloud.com",
+    "priceRange": "$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1920 Turning Leaf Lane",
+      "addressLocality": "Alexandria",
+      "addressRegion": "MN",
+      "postalCode": "56308",
+      "addressCountry": "US"
+    },
+    "founder": { "@type": "Person", "name": "Briana Weber" },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Locker rooms", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Showers", "value": true }
+    ]
+  }
+  </script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -513,7 +547,7 @@
     <section class="hero">
       <div class="hero-content">
         <div class="hero-eyebrow">Healing · Strength · Renewal</div>
-        <div class="hero-brand">The Wellness Collective Studios</div>
+        <div class="hero-brand">The Wellness Collective Studios · Alexandria, MN</div>
         <h1 class="hero-title">Come back<br>to <em>yourself.</em></h1>
         <p class="hero-body">
           Life is full. We see you giving your all — to the people you love, the work you do, the things that matter. The Wellness Collective Studios are where you come back to yourself, where you're reminded that wellness isn't about doing more or working harder — it's about returning to who you were created to be. Whole. Strong. Grounded. <strong>WELL.</strong>
@@ -1228,6 +1262,9 @@ Here's the truth: the studio has grown faster than we ever imagined, and Restore
       <a href="#" onclick="showSection('training')">Small Group Training</a>
       <a href="#" onclick="showSection('foundation')">The Foundation</a>
       <a href="#" onclick="showSection('retreat')">Restore Retreat</a>
+      <a href="yoga-alexandria-mn.html">Yoga in Alexandria</a>
+      <a href="fitness-classes-alexandria-mn.html">Fitness Classes</a>
+      <a href="small-group-training-alexandria-mn.html">Small Group Training at Valhalla</a>
       <a href="lmnt-order.html">Order LMNT</a>
       <a href="#book" onclick="showSection('classes'); document.getElementById('book').scrollIntoView({behavior: 'smooth'}); return false;">Book Now</a>
     </div>
@@ -1299,6 +1336,17 @@ setTimeout(function () {
     obs.observe(box, { childList: true, subtree: true });
   });
 }, 6000);
+</script>
+<script>
+  // Open the right tab when a visitor arrives from another page, e.g. alexandriawell.com/#book
+  (function () {
+    var map = { book: 'classes', classes: 'classes', membership: 'membership', training: 'training', foundation: 'foundation', retreat: 'retreat' };
+    var h = (location.hash || '').slice(1);
+    if (map[h]) {
+      showSection(map[h]);
+      if (h === 'book') setTimeout(function () { var b = document.getElementById('book'); if (b) b.scrollIntoView(); }, 300);
+    }
+  })();
 </script>
 </body>
 </html>
